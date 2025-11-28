@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Saya</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f8ff;
+            color: #003366;
+        }
+
+        /* NAVBAR */
+        nav {
+            background: #0066cc;
+            padding: 15px 30px;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            left: 0;
+            z-index: 10;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* SECTION */
+        section {
+            padding: 80px 40px;
+            min-height: 100vh;
+        }
+
+        /* HOME */
+        #home {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 40px;
+        }
+        #home img {
+            width: 280px;
+            border-radius: 20px;
+        }
+
+        /* ABOUT */
+        #about {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+        }
+        #about img {
+            width: 250px;
+            border-radius: 20px;
+        }
+
+        /* PROJECT */
+        .project-card {
+            background: white;
+            padding: 20px;
+            margin: 15px 0;
+            border-left: 5px solid #0066cc;
+            border-radius: 8px;
+        }
+
+        /* CONTACT */
+        form {
+            max-width: 400px;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin-top: 10px;
+            border: 2px solid #0066cc;
+            border-radius: 6px;
+        }
+        button {
+            background: #0066cc;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            margin-top: 10px;
+            cursor: pointer;
+            border-radius: 6px;
+        }
+        button:hover {
+            background: #004c99;
+        }
+    </style>
+
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#project">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- HOME -->
+    <section id="home">
+        <div>
+            <h1>Halo, Nama Saya Depi Mulyani</h1>
+            <p>Selamat datang di portofolio saya.</p>
+        </div>
+        <img src="foto/WhatsApp Image 2025-11-28 at 14.28.38 (1).jpeg" alt="Foto Home">
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <img src="foto4/WhatsApp Image 2025-11-28 at 15.24.13.jpeg">
+        <div>
+            <h2>Tentang Saya</h2>
+            <p>
+            Halo Saya Depi Mulyani seorang Pelajar Jurusan Rpl di Sekolah SMK pelita nusa Saya membuat website ini karena saya tahu betapa sulitnya mencari sumber daya yang jelas dan relatable selama masa studi. Saya ingat saat saya kesulitan memahami konsep Membuat website sejak saat itu, saya berjanji untuk menyederhanakan materi sulit dan membagikannya kepada Anda."
+            </p>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="project">
+        <h2>Projects</h2>
+
+        <div class="project-card">
+            <h3>Project 1</h3>
+            <img src="foto2/WhatsApp Image 2025-11-28 at 14.54.33.jpeg" alt="">
+            <p>Membuat Desain Table HTML & CSS</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Project 2</h3>
+            <img src="foto3/WhatsApp Image 2025-11-28 at 14.53.47.jpeg" alt="">
+            <p>Membuat Database</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Project 3</h3>
+            <img src="foto5/WhatsApp Image 2025-11-28 at 15.27.05.jpeg" alt="">
+            <p>Membuat Registrasi Form</p>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <h2>Contact</h2>
+        <form>
+            <input type="text" placeholder="Nama" required>
+            <input type="email" placeholder="Email" required>
+            <textarea rows="5" placeholder="Pesan"></textarea>
+            <button type="submit">Kirim</button>
+        </form>
+    </section>
+
+</body>
+</html>
